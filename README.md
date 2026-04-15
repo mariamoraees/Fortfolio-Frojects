@@ -1,4 +1,4 @@
-# Fortfolio-Frojects
+# portfolio-projects
 Learning repository – practicing Excel, SQL, and Power BI projects
 
 Update README with future work plan
